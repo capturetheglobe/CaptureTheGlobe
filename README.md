@@ -1,5 +1,8 @@
 <div align="center">
-# 🌍 CTG — CAPTURE THE GLOBE
+  
+<img src="https://github.com/CaptureTheGlobe.png" width="100" alt="CTG Logo">
+  
+# CTG — CAPTURE THE GLOBE
 
 ### *Innovation Beyond Boundaries.*
 </div>
@@ -100,10 +103,17 @@ Whether it is a research initiative, innovative product, open-source project or 
 
 **Let's build something extraordinary together.**
 
-- 🌐 Website: [Official CTG Website](https://capturetheglobe.vercel.app)
-- 💼 LinkedIn: [CTG — Capture The Globe](https://www.linkedin.com/company/capture-the-globe)
-- 📧 Business Enquiries: Contact our team through our official website.
-- 💻 GitHub: [CaptureTheGlobe](https://github.com/CaptureTheGlobe)
+📧 **Business Enquiries:** Contact our team through our official website or Email Us .
+
+🌐 **Website:** https://capturetheglobe.vercel.app
+
+📧 **Email:** business.capturetheglobe@gmail.com
+
+💼 **LinkedIn:** https://www.linkedin.com/company/capture-the-globe
+
+💻 **GitHub:** https://github.com/CaptureTheGlobe
+
+
 
 ---
 
