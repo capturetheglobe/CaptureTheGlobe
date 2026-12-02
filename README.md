@@ -1,7 +1,8 @@
-
+<div align="center">
 # 🌍 CTG — CAPTURE THE GLOBE
 
-### Empowering a Connected World Through Innovation.
+### *Innovation Beyond Boundaries.*
+</div>
 
 **Empowering a connected world through bold innovation, intelligent engineering, and technology that transforms possibilities into reality.**
 
@@ -108,9 +109,7 @@ Whether it is a research initiative, innovative product, open-source project or 
 
 <div align="center">
 
-### CTG — CAPTURE THE GLOBE
-
-**CAPTURE THE GLOBE. ENGINEER THE FUTURE.**
+## CTG — CAPTURE THE GLOBE
 
 *Innovation Beyond Boundaries.*
 
