@@ -2,7 +2,7 @@
   
 <img src="https://github.com/CaptureTheGlobe.png" width="100" alt="CTG Logo">
   
-# CTG — CAPTURE THE GLOBE
+# CAPTURE THE GLOBE
 
 ### *Innovation Beyond Boundaries.*
 </div>
